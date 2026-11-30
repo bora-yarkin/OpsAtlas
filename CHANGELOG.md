@@ -62,6 +62,12 @@ Automated release notes are generated below from synchronized commit history.
 
 <!-- opsatlas-versioning:start -->
 
+## [0.10.4] - 2026-11-30
+
+### Changed
+
+- Align Dependabot schedule.
+
 ## [0.10.3] - 2026-11-30
 
 ### Fixed
