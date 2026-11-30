@@ -3,7 +3,7 @@
 
 // Shared shell widgets for workspace-style surfaces and toolbars.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/theme/theme.dart';
 import '../../core/widgets/atlas_ui.dart';

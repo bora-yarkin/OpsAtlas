@@ -3,8 +3,8 @@
 
 // Theme mode controller with persisted light and dark preference state.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/legacy.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 final themeControllerProvider = ChangeNotifierProvider<ThemeController>((ref) {

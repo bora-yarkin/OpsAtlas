@@ -62,6 +62,12 @@ Automated release notes are generated below from synchronized commit history.
 
 <!-- opsatlas-versioning:start -->
 
+## [0.10.2] - 2026-11-30
+
+### Changed
+
+- Update GitHub Actions and migrate to standalone Flutter UI packages.
+
 ## [0.10.1] - 2026-11-30
 
 ### Fixed

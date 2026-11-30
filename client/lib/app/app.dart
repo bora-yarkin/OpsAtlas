@@ -3,9 +3,8 @@
 
 // Root application widget that applies branding, theming, localization, and routing.
 
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../core/api/branding.dart';
 import '../core/i18n/app_localizations.dart';
@@ -58,9 +57,7 @@ class App extends ConsumerWidget {
       supportedLocales: localeCtrl.supportedLocales,
       localizationsDelegates: const [
         AppLocalizations.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ],
       routerConfig: router,
     );

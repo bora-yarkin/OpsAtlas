@@ -4,33 +4,34 @@
 name: opsatlas_client
 description: Flutter web client for OpsAtlas, a self-hosted operations workspace for procedures, incidents, and follow-up work.
 publish_to: none
-version: 0.10.1+87
+version: 0.10.2+88
 homepage: https://github.com/bora-yarkin/OpsAtlas
 repository: https://github.com/bora-yarkin/OpsAtlas.git
 issue_tracker: https://github.com/bora-yarkin/OpsAtlas/issues
 
 environment:
-  sdk: ">=3.11.0"
+  sdk: ">=3.14.0"
+  flutter: ">=3.50.0"
 
 dependencies:
   flutter:
     sdk: flutter
   flutter_web_plugins:
     sdk: flutter
-  flutter_localizations:
-    sdk: flutter
-  flutter_riverpod: ">=3.3.2"
-  go_router: ^17.3.0
-  dio: ^5.10.0
+  material_ui: ^1.11.1
+  cupertino_ui: ^1.1.7
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.4
+  dio: ^5.11.1
   flutter_html: ">=3.0.0"
   html_editor_enhanced: ">=2.7.1"
   markdown: ">=7.3.1"
-  shared_preferences: ">=2.5.5"
+  shared_preferences: ^2.5.6
   file_picker: ">=10.3.10"
   flutter_dropzone: ">=4.2.1"
-  flutter_svg: ">=2.3.0"
+  flutter_svg: ^2.5.1
   qr_flutter: ">=4.1.0"
-  google_fonts: ^8.1.0
+  google_fonts: ^9.0.0
 
 dev_dependencies:
   flutter_test:

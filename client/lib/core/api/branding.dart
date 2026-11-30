@@ -3,8 +3,8 @@
 
 // Runtime branding models and providers for titles, icons, and theme overrides.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'api_client.dart';
 import 'server_config.dart';

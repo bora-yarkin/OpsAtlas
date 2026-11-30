@@ -146,7 +146,7 @@ class ApiClient {
       );
       final data = response.data;
       if (data is! Map) {
-        return _rehydrateAuthProfile();
+        return await _rehydrateAuthProfile();
       }
 
       final payload = data.cast<String, dynamic>();
@@ -168,7 +168,7 @@ class ApiClient {
         }
         return true;
       }
-      return _rehydrateAuthProfile();
+      return await _rehydrateAuthProfile();
     } on DioException {
       await auth.clearSession();
       return false;

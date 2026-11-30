@@ -3,9 +3,9 @@
 
 // Dashboard screen and aggregate providers for operational overview widgets.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/api/api_client.dart';
 import '../../core/api/request_error.dart';
