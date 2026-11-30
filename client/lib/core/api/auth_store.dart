@@ -24,11 +24,7 @@ class AuthStore extends ChangeNotifier {
   final ServerConfigController? _serverConfig;
   final bool _allowDefaultBaseUrl;
 
-  AuthStore({
-    ServerConfigController? serverConfig,
-    bool allowDefaultBaseUrl = true,
-  }) : _serverConfig = serverConfig,
-       _allowDefaultBaseUrl = allowDefaultBaseUrl;
+  AuthStore({this._serverConfig, this._allowDefaultBaseUrl = true});
 
   static const _tokenKey = 'token';
   static const _refreshTokenKey = 'refresh_token';

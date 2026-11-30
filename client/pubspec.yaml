@@ -4,7 +4,7 @@
 name: opsatlas_client
 description: Flutter web client for OpsAtlas, a self-hosted operations workspace for procedures, incidents, and follow-up work.
 publish_to: none
-version: 0.10.2+88
+version: 0.10.3+89
 homepage: https://github.com/bora-yarkin/OpsAtlas
 repository: https://github.com/bora-yarkin/OpsAtlas.git
 issue_tracker: https://github.com/bora-yarkin/OpsAtlas/issues

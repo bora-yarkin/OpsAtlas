@@ -207,7 +207,6 @@ jobs:
           path: |
             client/coverage/lcov.info
             client/test-results/flutter-pub-get.log
-            client/pubspec.lock
             client/test-results/flutter-analyze.log
             client/test-results/flutter-test.log
           if-no-files-found: warn

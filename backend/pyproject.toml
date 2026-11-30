@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OpsAtlas-backend"
-version = "0.10.2"
+version = "0.10.3"
 description = "FastAPI backend for OpsAtlas, a self-hosted operations workspace for procedures, incidents, and follow-up work."
 readme = "README.md"
 authors = [

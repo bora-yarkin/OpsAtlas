@@ -62,6 +62,12 @@ Automated release notes are generated below from synchronized commit history.
 
 <!-- opsatlas-versioning:start -->
 
+## [0.10.3] - 2026-11-30
+
+### Fixed
+
+- Resolve Flutter analyzer diagnostics and synchronize dependency lock.
+
 ## [0.10.2] - 2026-11-30
 
 ### Changed

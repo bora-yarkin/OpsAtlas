@@ -3,6 +3,6 @@
 
 """Generated repository release metadata consumed by runtime health surfaces."""
 
-APP_VERSION = "0.10.2"
-APP_BUILD = 88
-APP_RELEASE = "0.10.2+88"
+APP_VERSION = "0.10.3"
+APP_BUILD = 89
+APP_RELEASE = "0.10.3+89"
