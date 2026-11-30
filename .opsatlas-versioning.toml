@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 [versioning]
-bootstrap_commit = "83ce935115e146a954791d2161768176478a29bc"
-base_version = "0.1.65"
-base_build = 65
+bootstrap_commit = "63ac24c969d55c46443aea16c7bb0e76abdcc876"
+base_version = "0.10.0"
+base_build = 86
 changelog_start_marker = "<!-- opsatlas-versioning:start -->"
 changelog_end_marker = "<!-- opsatlas-versioning:end -->"
