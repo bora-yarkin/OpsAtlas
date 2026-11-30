@@ -19,18 +19,18 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  flutter_riverpod: ">=3.3.2"
-  go_router: ^17.3.0
-  dio: ^5.10.0
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.4
+  dio: ^5.11.1
   flutter_html: ">=3.0.0"
   html_editor_enhanced: ">=2.7.1"
   markdown: ">=7.3.1"
-  shared_preferences: ">=2.5.5"
+  shared_preferences: ^2.5.6
   file_picker: ">=10.3.10"
   flutter_dropzone: ">=4.2.1"
-  flutter_svg: ">=2.3.0"
+  flutter_svg: ^2.5.1
   qr_flutter: ">=4.1.0"
-  google_fonts: ^8.1.0
+  google_fonts: ^9.0.0
 
 dev_dependencies:
   flutter_test:
