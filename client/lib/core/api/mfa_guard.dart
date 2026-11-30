@@ -4,8 +4,8 @@
 // MFA guard helpers for flows that require a verified session.
 
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../i18n/app_localizations.dart';
 import '../widgets/app_dialog.dart';

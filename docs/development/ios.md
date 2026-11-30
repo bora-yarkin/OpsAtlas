@@ -17,7 +17,7 @@ and only then proceeds to sign-in.
 - macOS with Xcode installed
 - CocoaPods
 - an iOS simulator or connected iPhone/iPad
-- Flutter stable with iOS support enabled
+- Flutter 3.50 or later with iOS support enabled
 
 ## Initial Setup
 

@@ -3,8 +3,8 @@
 
 // Brand-aware image widgets for logos, icons, and themed assets.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BrandAssetImage extends StatelessWidget {
   final String? url;

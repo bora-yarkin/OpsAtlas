@@ -3,7 +3,7 @@
 
 // Command palette state and UI for keyboard-driven navigation and actions.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart'
     show ConsumerState, ConsumerStatefulWidget;
 import 'package:flutter_riverpod/legacy.dart'

@@ -1,11 +1,11 @@
 // SPDX-FileCopyrightText: 2026 Bora Yarkın
 // SPDX-License-Identifier: GPL-3.0-only
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-
+import 'package:material_ui/material_ui.dart';
 import 'package:opsatlas_client/core/theme/theme_controller.dart';
+
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

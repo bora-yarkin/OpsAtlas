@@ -38,7 +38,7 @@ testing target and are intentionally excluded from release bundles.
 ### Prerequisites
 
 - Python 3.11+
-- Flutter SDK
+- Flutter SDK 3.50 or later
 - PostgreSQL or SQLite
 
 ### Local stack

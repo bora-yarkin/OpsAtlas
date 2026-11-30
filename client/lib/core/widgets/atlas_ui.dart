@@ -3,7 +3,7 @@
 
 // Shared page frames, panels, and UI primitives for the OpsAtlas design system.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../navigation/app_route_navigation.dart';
 import '../theme/theme.dart';

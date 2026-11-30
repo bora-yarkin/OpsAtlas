@@ -62,6 +62,26 @@ Automated release notes are generated below from synchronized commit history.
 
 <!-- opsatlas-versioning:start -->
 
+## [0.10.3] - 2026-11-30
+
+### Fixed
+
+- Resolve Flutter analyzer diagnostics and synchronize dependency lock.
+
+## [0.10.2] - 2026-11-30
+
+### Changed
+
+- Update GitHub Actions and migrate to standalone Flutter UI packages.
+
+## [0.10.1] - 2026-11-30
+
+### Fixed
+
+- Restore version history and refresh audited backend dependencies.
+
+<!-- opsatlas-versioning:end -->
+
 ## [0.10.0] - 2026-07-01
 
 ### Added
@@ -188,7 +208,6 @@ Automated release notes are generated below from synchronized commit history.
 
 - Implement synchronized semantic versioning and automated changelog.
 
-<!-- opsatlas-versioning:end -->
 
 ## 2026-06-24 - Documentation And Release Structure
 

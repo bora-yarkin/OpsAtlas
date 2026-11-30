@@ -3,8 +3,8 @@
 
 // Dedicated execution screen for manual tasks with checklist progress and evidence.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../core/api/api_client.dart';
 import '../../core/api/request_error.dart';
